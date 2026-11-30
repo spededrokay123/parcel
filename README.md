@@ -24,7 +24,6 @@ parcel/
 └── output.py     table, CSV and JSON output
 tests/            later issue
 ```
-```
 
 
 
