@@ -13,6 +13,8 @@ git clone https://github.com/<your-username>/parcel.git
 cd parcel
 pip install -r requirements.txt
 
+```
+
 ## Project layout
 
 ```
